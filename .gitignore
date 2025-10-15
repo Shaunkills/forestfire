@@ -1,0 +1,18 @@
+# Python / Flask
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+instance/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.vscode/
+
